@@ -9,3 +9,7 @@ cmake ${CMAKE_ARGS} -G "$CMAKE_GENERATOR" \
 
 make -j${CPU_COUNT}
 make install
+
+# The qhull-static build provides the full set of cmake configs, so let that handle
+# the exports
+rm -rf ${PREFIX}/lib/cmake/Qhull
